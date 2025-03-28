@@ -1,4 +1,4 @@
-discount-aggregator/
+`discount-aggregator/
 ├── backend/
 │   └── [Spring Boot проект]
 ├── frontend/
@@ -81,4 +81,4 @@ frontend/
 ├── Dockerfile
 ├── nginx.conf
 ├── package.json
-└── README.md
+└── README.md`
